@@ -3,32 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Favorite!</title>
+    <title>JR JR Fanpage</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="title">
-        <h1>Fanpage : Pentatonix</h1>
-    </div>
-    <div class="intro">
-        <p>Welcome to my fanpage. </p>
-        <p>Here you can find some information about my favorite artist : Pentatonix</p>
 
-        <p>I really like this band, because all their songs are sung acapella.</p>
-        <p>That means, they don't use any instruments!</p>
-        <p>They do everything with their voices!</p>
-    </div>
-    <div class="youtube">
-        <iframe width="560" 
-                height="315" 
-                src="https://www.youtube.com/embed/3MteSlpxCpo" 
-                title="YouTube video player" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                allowfullscreen></iframe>
-    </div>
-    <div class="menu">
-        <a href="statistics.html"><input type="button" value="statistics"></a>
-    </div>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">JR JR Fanpage</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#music">Music</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero d-flex align-items-center text-center text-white">
+        <div class="container">
+            <div class="d-flex justify-content-center align-items-center banner-container">
+                <img src="https://m.media-amazon.com/images/M/MV5BMGM4NWEzOTQtMjA3Ni00ZTA2LWFjMTktNjM4MGZjZTdmNDE3XkEyXkFqcGc@._V1_.jpg" class="img-fluid">
+                <div class="container-sm">
+<h1 class="display-3 fw-bold fade-in">JR JR</h1>
+                 <p class="lead fade-in delay">Indie pop vibes with soul and storytelling</p>
+                 <a href="#music" class="btn btn-lg btn-primary mt-3 hover-grow">Explore Music</a>
+                </div>
+                
+            </div>
+            
+           
+            
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container py-5">
+        <h2 class="mb-4 text-center">About the Band</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p>
+                    JR JR is an indie pop band known for blending electronic sounds with emotional songwriting.
+                    Originally called Dale Earnhardt Jr. Jr., the duo creates music that feels both nostalgic and modern.
+                </p>
+                <p>
+                    Their sound combines catchy melodies, thoughtful lyrics, and creative production—
+                    making them stand out in the indie scene.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4"
+                     class="img-fluid rounded shadow hover-grow"
+                     alt="Concert vibe">
+            </div>
+        </div>
+    </section>
+
+    <!-- MUSIC SECTION -->
+    <section id="music" class="bg-light py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Popular Tracks</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card shadow hover-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Gone</h5>
+                            <p class="card-text">A dreamy, emotional track with layered harmonies.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow hover-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Clean Up</h5>
+                            <p class="card-text">Energetic and catchy with a polished indie pop feel.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow hover-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Low</h5>
+                            <p class="card-text">Smooth, introspective, and rhythmically engaging.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section id="video" class="container py-5 text-center">
+        <h2 class="mb-4">Watch & Listen</h2>
+        <div class="ratio ratio-16x9 shadow">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/nq0mpgHNapc?si=oHMHblUWRUzt5iDd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta text-center text-white py-5">
+        <div class="container">
+            <h2>Want More?</h2>
+            <p>Check out stats, albums, and more content!</p>
+            <a href="statistics.html" class="btn btn-outline-light btn-lg hover-grow">View Statistics</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2026 JR JR Fanpage | Built for DevOps Demo 🚀</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>

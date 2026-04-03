@@ -1,8 +1,51 @@
-body{
-    text-align: center;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+body {
+    font-family: 'Poppins', sans-serif;
 }
 
-div{
-    margin-bottom: 20px;
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #4a00e0);
+}
+
+/* CTA gradient */
+.cta {
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+}
+
+/* Hover effects */
+.hover-grow {
+    transition: transform 0.3s ease;
+}
+.hover-grow:hover {
+    transform: scale(1.05);
+}
+
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.fade-in.delay {
+    animation-delay: 0.5s;
+}
+.banner-container {
+    /*flex-direction: column;*/
+}
+.banner-container > img {
+    width: 35%;
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
 }
